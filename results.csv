@@ -1,0 +1,205 @@
+timestamp,tool,version,layout,resources,variant,rep,step,wall_s,max_rss_kb,user_s,sys_s,state_bytes
+2026-11-30T16:27:48,terraform,v1.17.2,flat,1000,default,1,init,0.15,89672,0.14,0.07,
+2026-11-30T16:28:23,terraform,v1.17.2,flat,1000,default,1,apply_create,34.91,166100,51.74,2.88,2337641
+2026-11-30T16:28:25,terraform,v1.17.2,flat,1000,default,1,plan_noop_refresh,1.53,194640,6.38,0.4,
+2026-11-30T16:28:27,terraform,v1.17.2,flat,1000,default,1,plan_noop_norefresh,1.73,195400,6.32,0.38,
+2026-11-30T16:28:28,terraform,v1.17.2,flat,1000,default,1,apply_one_change,1.83,205248,6.89,0.41,
+2026-11-30T16:28:29,opentofu,v1.13.11,flat,1000,default,1,init,0.09,84912,0.12,0.03,
+2026-11-30T16:28:30,opentofu,v1.13.11,flat,1000,default,1,apply_create,1.71,154676,8.37,0.49,2270639
+2026-11-30T16:28:32,opentofu,v1.13.11,flat,1000,default,1,plan_noop_refresh,1.22,180288,6.53,0.33,
+2026-11-30T16:28:33,opentofu,v1.13.11,flat,1000,default,1,plan_noop_norefresh,1.32,182628,6.19,0.35,
+2026-11-30T16:28:35,opentofu,v1.13.11,flat,1000,default,1,apply_one_change,1.82,184172,7.16,0.42,
+2026-11-30T16:28:37,opentofu,v1.13.11,flat,1000,default,2,apply_create,1.81,160360,8.66,0.48,2270639
+2026-11-30T16:28:38,opentofu,v1.13.11,flat,1000,default,2,plan_noop_refresh,1.15,177560,6.3,0.33,
+2026-11-30T16:28:39,opentofu,v1.13.11,flat,1000,default,2,plan_noop_norefresh,1.09,178132,5.74,0.31,
+2026-11-30T16:28:41,opentofu,v1.13.11,flat,1000,default,2,apply_one_change,1.49,179692,6.77,0.41,
+2026-11-30T16:29:14,terraform,v1.17.2,flat,1000,default,2,apply_create,33.15,162880,50.04,2.64,2337641
+2026-11-30T16:29:15,terraform,v1.17.2,flat,1000,default,2,plan_noop_refresh,1.36,194376,6.25,0.32,
+2026-11-30T16:29:17,terraform,v1.17.2,flat,1000,default,2,plan_noop_norefresh,1.29,195260,5.58,0.31,
+2026-11-30T16:29:19,terraform,v1.17.2,flat,1000,default,2,apply_one_change,2.59,222864,7.67,0.46,
+2026-11-30T16:29:54,terraform,v1.17.2,flat,1000,default,3,apply_create,35.18,162512,52.21,2.53,2337641
+2026-11-30T16:29:56,terraform,v1.17.2,flat,1000,default,3,plan_noop_refresh,1.37,197784,6.11,0.36,
+2026-11-30T16:29:57,terraform,v1.17.2,flat,1000,default,3,plan_noop_norefresh,1.41,198448,5.95,0.37,
+2026-11-30T16:29:59,terraform,v1.17.2,flat,1000,default,3,apply_one_change,1.91,219652,6.89,0.43,
+2026-11-30T16:30:01,opentofu,v1.13.11,flat,1000,default,3,apply_create,1.62,161012,8.11,0.5,2270639
+2026-11-30T16:30:02,opentofu,v1.13.11,flat,1000,default,3,plan_noop_refresh,1.18,178888,6.4,0.32,
+2026-11-30T16:30:05,opentofu,v1.13.11,flat,1000,default,3,plan_noop_norefresh,2.36,182356,7.02,0.41,
+2026-11-30T16:30:06,opentofu,v1.13.11,flat,1000,default,3,apply_one_change,1.53,177816,6.85,0.4,
+2026-11-30T16:30:07,terraform,v1.17.2,flat,5000,default,1,init,0.36,124804,0.53,0.09,
+2026-11-30T16:44:38,terraform,v1.17.2,flat,5000,default,1,apply_create,870.9,460168,1286.26,52.33,11729641
+2026-11-30T16:44:46,terraform,v1.17.2,flat,5000,default,1,plan_noop_refresh,8.44,501968,32.88,1.19,
+2026-11-30T16:44:54,terraform,v1.17.2,flat,5000,default,1,plan_noop_norefresh,7.57,503184,30.0,1.18,
+2026-11-30T16:45:05,terraform,v1.17.2,flat,5000,default,1,apply_one_change,11.38,670700,36.98,1.63,
+2026-11-30T16:45:06,opentofu,v1.13.11,flat,5000,default,1,init,0.46,122608,0.63,0.14,
+2026-11-30T16:45:19,opentofu,v1.13.11,flat,5000,default,1,apply_create,13.46,345592,47.28,1.88,11394639
+2026-11-30T16:45:26,opentofu,v1.13.11,flat,5000,default,1,plan_noop_refresh,6.79,472180,31.09,1.41,
+2026-11-30T16:45:33,opentofu,v1.13.11,flat,5000,default,1,plan_noop_norefresh,7.22,469612,30.32,1.26,
+2026-11-30T16:45:42,opentofu,v1.13.11,flat,5000,default,1,apply_one_change,8.38,494660,35.17,1.46,
+2026-11-30T16:45:54,opentofu,v1.13.11,flat,5000,default,2,apply_create,12.1,333912,45.07,1.69,11394639
+2026-11-30T16:46:01,opentofu,v1.13.11,flat,5000,default,2,plan_noop_refresh,6.57,478512,31.19,1.28,
+2026-11-30T16:46:07,opentofu,v1.13.11,flat,5000,default,2,plan_noop_norefresh,6.28,470680,28.58,1.16,
+2026-11-30T16:46:15,opentofu,v1.13.11,flat,5000,default,2,apply_one_change,7.78,515764,33.07,1.38,
+2026-11-30T17:01:01,terraform,v1.17.2,flat,5000,default,2,apply_create,886.56,455072,1307.84,55.07,11729641
+2026-11-30T17:01:08,terraform,v1.17.2,flat,5000,default,2,plan_noop_refresh,6.38,493236,28.46,1.21,
+2026-11-30T17:01:15,terraform,v1.17.2,flat,5000,default,2,plan_noop_norefresh,7.31,489444,28.26,1.02,
+2026-11-30T17:01:25,terraform,v1.17.2,flat,5000,default,2,apply_one_change,9.9,731044,34.81,1.51,
+2026-11-30T17:18:20,terraform,v1.17.2,flat,5000,default,3,apply_create,1014.76,469824,1440.64,56.82,11729641
+2026-11-30T17:18:27,terraform,v1.17.2,flat,5000,default,3,plan_noop_refresh,7.55,499104,32.3,1.24,
+2026-11-30T17:18:35,terraform,v1.17.2,flat,5000,default,3,plan_noop_norefresh,7.03,496652,27.93,1.12,
+2026-11-30T17:18:45,terraform,v1.17.2,flat,5000,default,3,apply_one_change,10.7,725196,35.02,1.57,
+2026-11-30T17:32:34,terraform,v1.17.2,flat,1000,default backend=s3,1,init,0.14,93168,0.12,0.06,
+2026-11-30T17:32:39,terraform,v1.17.2,flat,1000,default backend=s3,1,apply_create,3.38,159292,9.22,0.52,2337638
+2026-11-30T17:32:40,terraform,v1.17.2,flat,1000,default backend=s3,1,plan_noop_refresh,1.42,189616,6.12,0.37,
+2026-11-30T17:32:41,terraform,v1.17.2,flat,1000,default backend=s3,1,plan_noop_norefresh,1.27,191328,5.71,0.35,
+2026-11-30T17:32:43,terraform,v1.17.2,flat,1000,default backend=s3,1,apply_one_change,1.74,189320,6.67,0.41,
+2026-11-30T17:32:45,opentofu,v1.13.11,flat,1000,default backend=s3,1,init,0.12,88888,0.14,0.04,
+2026-11-30T17:32:48,opentofu,v1.13.11,flat,1000,default backend=s3,1,apply_create,2.09,163048,9.24,0.59,1003007
+2026-11-30T17:32:49,opentofu,v1.13.11,flat,1000,default backend=s3,1,plan_noop_refresh,1.75,166464,7.13,0.4,
+2026-11-30T17:32:51,opentofu,v1.13.11,flat,1000,default backend=s3,1,plan_noop_norefresh,1.63,160972,6.67,0.38,
+2026-11-30T17:32:53,opentofu,v1.13.11,flat,1000,default backend=s3,1,apply_one_change,1.77,170100,7.52,0.44,
+2026-11-30T17:32:56,opentofu,v1.13.11,flat,1000,default backend=s3,2,apply_create,1.92,159356,8.88,0.47,1003007
+2026-11-30T17:32:58,opentofu,v1.13.11,flat,1000,default backend=s3,2,plan_noop_refresh,1.18,164076,6.54,0.35,
+2026-11-30T17:32:59,opentofu,v1.13.11,flat,1000,default backend=s3,2,plan_noop_norefresh,1.21,160776,6.16,0.34,
+2026-11-30T17:33:01,opentofu,v1.13.11,flat,1000,default backend=s3,2,apply_one_change,2.46,167636,8.02,0.41,
+2026-11-30T17:33:07,terraform,v1.17.2,flat,1000,default backend=s3,2,apply_create,3.34,155144,9.34,0.52,2337638
+2026-11-30T17:33:08,terraform,v1.17.2,flat,1000,default backend=s3,2,plan_noop_refresh,1.26,194088,6.06,0.39,
+2026-11-30T17:33:09,terraform,v1.17.2,flat,1000,default backend=s3,2,plan_noop_norefresh,1.28,187368,5.66,0.33,
+2026-11-30T17:33:11,terraform,v1.17.2,flat,1000,default backend=s3,2,apply_one_change,1.67,201780,6.65,0.39,
+2026-11-30T17:33:17,terraform,v1.17.2,flat,1000,default backend=s3,3,apply_create,3.58,157736,9.48,0.51,2337638
+2026-11-30T17:33:18,terraform,v1.17.2,flat,1000,default backend=s3,3,plan_noop_refresh,1.3,189396,6.17,0.36,
+2026-11-30T17:33:19,terraform,v1.17.2,flat,1000,default backend=s3,3,plan_noop_norefresh,1.26,187340,5.69,0.34,
+2026-11-30T17:33:21,terraform,v1.17.2,flat,1000,default backend=s3,3,apply_one_change,1.66,202140,6.69,0.39,
+2026-11-30T17:33:25,opentofu,v1.13.11,flat,1000,default backend=s3,3,apply_create,2.3,159764,8.92,0.5,1003007
+2026-11-30T17:33:27,opentofu,v1.13.11,flat,1000,default backend=s3,3,plan_noop_refresh,1.31,164864,6.87,0.4,
+2026-11-30T17:33:28,opentofu,v1.13.11,flat,1000,default backend=s3,3,plan_noop_norefresh,1.16,159472,6.18,0.34,
+2026-11-30T17:33:29,opentofu,v1.13.11,flat,1000,default backend=s3,3,apply_one_change,1.56,167160,7.36,0.41,
+2026-11-30T17:33:31,terraform,v1.17.2,flat,5000,default backend=s3,1,init,0.33,128756,0.4,0.12,
+2026-11-30T17:34:17,terraform,v1.17.2,flat,5000,default backend=s3,1,apply_create,44.89,415260,111.26,2.29,11729638
+2026-11-30T17:34:25,terraform,v1.17.2,flat,5000,default backend=s3,1,plan_noop_refresh,8.07,467748,32.35,1.22,
+2026-11-30T17:34:31,terraform,v1.17.2,flat,5000,default backend=s3,1,plan_noop_norefresh,6.55,457032,27.16,1.14,
+2026-11-30T17:34:40,terraform,v1.17.2,flat,5000,default backend=s3,1,apply_one_change,9.05,580360,33.62,1.38,
+2026-11-30T17:34:42,opentofu,v1.13.11,flat,5000,default backend=s3,1,init,0.34,126492,0.47,0.1,
+2026-11-30T17:34:55,opentofu,v1.13.11,flat,5000,default backend=s3,1,apply_create,12.84,309288,46.4,1.73,5056607
+2026-11-30T17:35:03,opentofu,v1.13.11,flat,5000,default backend=s3,1,plan_noop_refresh,7.21,368056,34.22,1.21,
+2026-11-30T17:35:10,opentofu,v1.13.11,flat,5000,default backend=s3,1,plan_noop_norefresh,7.07,362804,32.25,1.16,
+2026-11-30T17:35:17,opentofu,v1.13.11,flat,5000,default backend=s3,1,apply_one_change,7.42,397684,35.7,1.31,
+2026-11-30T17:35:32,opentofu,v1.13.11,flat,5000,default backend=s3,2,apply_create,12.59,317704,45.66,1.77,5056607
+2026-11-30T17:35:38,opentofu,v1.13.11,flat,5000,default backend=s3,2,plan_noop_refresh,6.18,363496,32.62,1.18,
+2026-11-30T17:35:45,opentofu,v1.13.11,flat,5000,default backend=s3,2,plan_noop_norefresh,6.91,364200,31.14,1.1,
+2026-11-30T17:35:52,opentofu,v1.13.11,flat,5000,default backend=s3,2,apply_one_change,7.07,375500,34.01,1.23,
+2026-11-30T17:36:39,terraform,v1.17.2,flat,5000,default backend=s3,2,apply_create,44.81,428092,111.25,2.38,11729638
+2026-11-30T17:36:47,terraform,v1.17.2,flat,5000,default backend=s3,2,plan_noop_refresh,8.22,464848,32.46,1.24,
+2026-11-30T17:36:54,terraform,v1.17.2,flat,5000,default backend=s3,2,plan_noop_norefresh,7.48,458320,30.29,1.14,
+2026-11-30T17:37:03,terraform,v1.17.2,flat,5000,default backend=s3,2,apply_one_change,8.8,553440,33.09,1.39,
+2026-11-30T17:37:50,terraform,v1.17.2,flat,5000,default backend=s3,3,apply_create,44.35,408508,111.78,2.42,11729638
+2026-11-30T17:37:57,terraform,v1.17.2,flat,5000,default backend=s3,3,plan_noop_refresh,7.3,469224,32.55,1.33,
+2026-11-30T17:38:05,terraform,v1.17.2,flat,5000,default backend=s3,3,plan_noop_norefresh,7.39,463336,28.38,1.19,
+2026-11-30T17:38:15,terraform,v1.17.2,flat,5000,default backend=s3,3,apply_one_change,9.83,618468,35.9,1.37,
+2026-11-30T17:38:29,opentofu,v1.13.11,flat,5000,default backend=s3,3,apply_create,12.52,314896,45.37,1.76,5056607
+2026-11-30T17:38:36,opentofu,v1.13.11,flat,5000,default backend=s3,3,plan_noop_refresh,7.05,368440,34.19,1.16,
+2026-11-30T17:38:43,opentofu,v1.13.11,flat,5000,default backend=s3,3,plan_noop_norefresh,6.77,371820,32.64,1.2,
+2026-11-30T17:38:51,opentofu,v1.13.11,flat,5000,default backend=s3,3,apply_one_change,8.52,395416,35.45,1.4,
+2026-11-30T17:38:53,terraform,v1.17.2,flat,10000,default backend=s3,1,init,0.55,166212,0.79,0.13,
+2026-11-30T17:42:06,terraform,v1.17.2,flat,10000,default backend=s3,1,apply_create,191.93,878480,447.02,7.25,23469638
+2026-11-30T17:42:25,terraform,v1.17.2,flat,10000,default backend=s3,1,plan_noop_refresh,19.32,805552,67.22,2.41,
+2026-11-30T17:42:44,terraform,v1.17.2,flat,10000,default backend=s3,1,plan_noop_norefresh,18.53,796768,63.02,2.37,
+2026-11-30T17:43:08,terraform,v1.17.2,flat,10000,default backend=s3,1,apply_one_change,24.45,974196,76.78,2.9,
+2026-11-30T17:43:10,opentofu,v1.13.11,flat,10000,default backend=s3,1,init,0.58,175636,0.88,0.15,
+2026-11-30T17:43:50,opentofu,v1.13.11,flat,10000,default backend=s3,1,apply_create,39.47,566416,108.28,3.67,10123607
+2026-11-30T17:44:08,opentofu,v1.13.11,flat,10000,default backend=s3,1,plan_noop_refresh,17.51,614140,70.96,2.27,
+2026-11-30T17:44:25,opentofu,v1.13.11,flat,10000,default backend=s3,1,plan_noop_norefresh,17.32,617312,65.88,2.13,
+2026-11-30T17:44:44,opentofu,v1.13.11,flat,10000,default backend=s3,1,apply_one_change,18.63,688704,70.65,2.35,
+2026-11-30T17:45:22,opentofu,v1.13.11,flat,10000,default backend=s3,2,apply_create,35.96,518868,101.51,3.57,10123607
+2026-11-30T17:45:38,opentofu,v1.13.11,flat,10000,default backend=s3,2,plan_noop_refresh,16.37,628700,68.98,2.18,
+2026-11-30T17:45:53,opentofu,v1.13.11,flat,10000,default backend=s3,2,plan_noop_norefresh,14.36,630828,59.2,2.05,
+2026-11-30T17:46:09,opentofu,v1.13.11,flat,10000,default backend=s3,2,apply_one_change,16.57,689068,66.61,2.1,
+2026-11-30T17:48:47,terraform,v1.17.2,flat,10000,default backend=s3,2,apply_create,155.35,850700,394.57,5.61,23469638
+2026-11-30T17:49:02,terraform,v1.17.2,flat,10000,default backend=s3,2,plan_noop_refresh,15.51,802624,59.41,2.2,
+2026-11-30T17:49:20,terraform,v1.17.2,flat,10000,default backend=s3,2,plan_noop_norefresh,17.42,787676,59.78,2.27,
+2026-11-30T17:49:42,terraform,v1.17.2,flat,10000,default backend=s3,2,apply_one_change,22.77,1158912,73.6,2.78,
+2026-11-30T17:52:40,terraform,v1.17.2,flat,10000,default backend=s3,3,apply_create,175.55,908172,425.51,6.78,23469638
+2026-11-30T17:52:57,terraform,v1.17.2,flat,10000,default backend=s3,3,plan_noop_refresh,16.42,800928,62.0,2.09,
+2026-11-30T17:53:12,terraform,v1.17.2,flat,10000,default backend=s3,3,plan_noop_norefresh,15.52,788792,55.95,2.09,
+2026-11-30T17:53:32,terraform,v1.17.2,flat,10000,default backend=s3,3,apply_one_change,20.22,945632,68.37,2.72,
+2026-11-30T17:54:07,opentofu,v1.13.11,flat,10000,default backend=s3,3,apply_create,32.81,529660,98.08,3.2,10123607
+2026-11-30T17:54:22,opentofu,v1.13.11,flat,10000,default backend=s3,3,plan_noop_refresh,15.34,623652,66.72,2.06,
+2026-11-30T17:54:37,opentofu,v1.13.11,flat,10000,default backend=s3,3,plan_noop_norefresh,15.15,617344,60.61,1.96,
+2026-11-30T17:54:57,opentofu,v1.13.11,flat,10000,default backend=s3,3,apply_one_change,19.69,689164,74.37,2.51,
+2026-11-30T17:55:00,terraform,v1.17.2,flat,20000,default backend=s3,1,init,1.49,246196,2.08,0.27,
+2026-11-30T18:05:20,terraform,v1.17.2,flat,20000,default backend=s3,1,apply_create,619.81,1659636,1629.99,19.81,47044639
+2026-11-30T18:05:58,terraform,v1.17.2,flat,20000,default backend=s3,1,plan_noop_refresh,37.84,1518776,118.98,3.67,
+2026-11-30T18:06:37,terraform,v1.17.2,flat,20000,default backend=s3,1,plan_noop_norefresh,38.27,1491632,112.73,3.44,
+2026-11-30T18:07:23,terraform,v1.17.2,flat,20000,default backend=s3,1,apply_one_change,46.88,1975744,135.17,4.63,
+2026-11-30T18:07:25,opentofu,v1.13.11,flat,20000,default backend=s3,1,init,1.03,262236,1.66,0.21,
+2026-11-30T18:09:03,opentofu,v1.13.11,flat,20000,default backend=s3,1,apply_create,96.58,1012180,215.07,5.34,20352607
+2026-11-30T18:09:43,opentofu,v1.13.11,flat,20000,default backend=s3,1,plan_noop_refresh,39.98,1136632,129.57,3.55,
+2026-11-30T18:10:22,opentofu,v1.13.11,flat,20000,default backend=s3,1,plan_noop_norefresh,38.85,1131088,124.05,3.4,
+2026-11-30T18:11:05,opentofu,v1.13.11,flat,20000,default backend=s3,1,apply_one_change,43.83,1223252,135.79,4.08,
+2026-11-30T18:12:44,opentofu,v1.13.11,flat,20000,default backend=s3,2,apply_create,96.69,1080036,217.36,5.26,20352607
+2026-11-30T18:13:24,opentofu,v1.13.11,flat,20000,default backend=s3,2,plan_noop_refresh,40.25,1144544,131.29,3.63,
+2026-11-30T18:14:02,opentofu,v1.13.11,flat,20000,default backend=s3,2,plan_noop_norefresh,38.44,1132564,122.66,3.48,
+2026-11-30T18:14:46,opentofu,v1.13.11,flat,20000,default backend=s3,2,apply_one_change,43.97,1240584,136.81,4.01,
+2026-11-30T18:24:47,terraform,v1.17.2,flat,20000,default backend=s3,2,apply_create,598.98,1708112,1610.65,19.16,47044639
+2026-11-30T18:25:26,terraform,v1.17.2,flat,20000,default backend=s3,2,plan_noop_refresh,39.28,1522028,123.09,3.92,
+2026-11-30T18:26:04,terraform,v1.17.2,flat,20000,default backend=s3,2,plan_noop_norefresh,37.56,1496344,113.04,3.7,
+2026-11-30T18:26:53,terraform,v1.17.2,flat,20000,default backend=s3,2,apply_one_change,48.78,1814288,139.98,5.0,
+2026-11-30T18:36:51,terraform,v1.17.2,flat,20000,default backend=s3,3,apply_create,596.83,1657444,1616.27,19.22,47044639
+2026-11-30T18:37:30,terraform,v1.17.2,flat,20000,default backend=s3,3,plan_noop_refresh,39.44,1522412,121.57,3.62,
+2026-11-30T18:38:09,terraform,v1.17.2,flat,20000,default backend=s3,3,plan_noop_norefresh,38.93,1493756,114.08,3.65,
+2026-11-30T18:38:56,terraform,v1.17.2,flat,20000,default backend=s3,3,apply_one_change,46.55,2020956,135.67,4.32,
+2026-11-30T18:40:37,opentofu,v1.13.11,flat,20000,default backend=s3,3,apply_create,99.55,996944,221.41,5.44,20352607
+2026-11-30T18:41:17,opentofu,v1.13.11,flat,20000,default backend=s3,3,plan_noop_refresh,39.59,1118812,130.64,3.57,
+2026-11-30T18:41:56,opentofu,v1.13.11,flat,20000,default backend=s3,3,plan_noop_norefresh,38.89,1124304,123.63,3.37,
+2026-11-30T18:42:39,opentofu,v1.13.11,flat,20000,default backend=s3,3,apply_one_change,42.91,1251460,136.4,3.95,
+2026-11-30T18:42:40,terraform,v1.17.2,foreach,10000,default backend=s3,1,init,0.11,88184,0.08,0.05,
+2026-11-30T19:00:25,terraform,v1.17.2,foreach,10000,default backend=s3,1,apply_create,1064.42,587320,11110.03,93.7,18144817
+2026-11-30T19:10:31,terraform,v1.17.2,foreach,10000,default backend=s3,1,plan_noop_refresh,606.08,790592,5293.75,25.31,
+2026-11-30T19:20:34,terraform,v1.17.2,foreach,10000,default backend=s3,1,plan_noop_norefresh,603.42,768736,5238.47,23.94,
+2026-11-30T19:30:41,terraform,v1.17.2,foreach,10000,default backend=s3,1,apply_one_change,606.9,803140,5287.15,25.86,
+2026-11-30T19:30:42,opentofu,v1.13.11,foreach,10000,default backend=s3,1,init,0.07,83292,0.06,0.03,
+2026-11-30T19:48:40,opentofu,v1.13.11,foreach,10000,default backend=s3,1,apply_create,1077.42,385344,11150.51,97.22,6724729
+2026-11-30T19:58:43,opentofu,v1.13.11,foreach,10000,default backend=s3,1,plan_noop_refresh,602.98,464528,5493.01,28.94,
+2026-11-30T20:08:44,opentofu,v1.13.11,foreach,10000,default backend=s3,1,plan_noop_norefresh,601.05,451276,5485.43,29.96,
+2026-11-30T20:18:48,opentofu,v1.13.11,foreach,10000,default backend=s3,1,apply_one_change,603.46,452468,5482.03,29.54,
+2026-11-30T20:36:45,opentofu,v1.13.11,foreach,10000,default backend=s3,2,apply_create,1075.71,374528,11117.4,96.53,6724729
+2026-11-30T20:46:45,opentofu,v1.13.11,foreach,10000,default backend=s3,2,plan_noop_refresh,600.25,453376,5478.32,28.57,
+2026-11-30T20:56:42,opentofu,v1.13.11,foreach,10000,default backend=s3,2,plan_noop_norefresh,596.79,449840,5446.9,29.63,
+2026-11-30T21:06:40,opentofu,v1.13.11,foreach,10000,default backend=s3,2,apply_one_change,598.45,448772,5482.75,28.65,
+2026-11-30T21:24:21,terraform,v1.17.2,foreach,10000,default backend=s3,2,apply_create,1059.48,604156,11098.89,91.26,18144817
+2026-11-30T21:34:57,terraform,v1.17.2,foreach,10000,default backend=s3,2,plan_noop_refresh,635.65,794904,5475.69,28.45,
+2026-11-30T21:44:58,terraform,v1.17.2,foreach,10000,default backend=s3,2,plan_noop_norefresh,601.05,772388,5243.93,23.76,
+2026-11-30T21:55:09,terraform,v1.17.2,foreach,10000,default backend=s3,2,apply_one_change,610.71,797440,5317.92,25.9,
+2026-11-30T22:14:07,terraform,v1.17.2,foreach,10000,default backend=s3,3,apply_create,1136.69,608328,11545.76,107.24,18144817
+2026-11-30T22:26:25,terraform,v1.17.2,foreach,10000,default backend=s3,3,plan_noop_refresh,737.86,792380,5823.87,35.19,
+2026-11-30T22:36:34,terraform,v1.17.2,foreach,10000,default backend=s3,3,plan_noop_norefresh,608.82,781760,5267.59,25.94,
+2026-11-30T22:48:42,terraform,v1.17.2,foreach,10000,default backend=s3,3,apply_one_change,728.04,806424,5958.1,39.82,
+2026-11-30T23:07:42,opentofu,v1.13.11,foreach,10000,default backend=s3,3,apply_create,1138.05,368736,11445.88,105.55,6724729
+2026-11-30T23:17:41,opentofu,v1.13.11,foreach,10000,default backend=s3,3,plan_noop_refresh,599.32,422392,5476.96,28.38,
+2026-11-30T23:27:40,opentofu,v1.13.11,foreach,10000,default backend=s3,3,plan_noop_norefresh,599.11,427444,5449.48,29.38,
+2026-11-30T23:37:43,opentofu,v1.13.11,foreach,10000,default backend=s3,3,apply_one_change,603.26,435192,5483.32,29.65,
+2026-11-30T23:37:45,terraform,v1.17.2,modules,10000,default backend=s3,1,init,0.31,108920,0.3,0.09,
+2026-11-30T23:40:05,terraform,v1.17.2,modules,10000,default backend=s3,1,apply_create,139.51,765236,392.46,5.21,24131783
+2026-11-30T23:40:19,terraform,v1.17.2,modules,10000,default backend=s3,1,plan_noop_refresh,14.08,740412,55.38,1.73,
+2026-11-30T23:40:34,terraform,v1.17.2,modules,10000,default backend=s3,1,plan_noop_norefresh,14.55,724472,52.36,1.85,
+2026-11-30T23:40:53,terraform,v1.17.2,modules,10000,default backend=s3,1,apply_one_change,19.2,994528,66.03,2.45,
+2026-11-30T23:40:54,opentofu,v1.13.11,modules,10000,default backend=s3,1,init,0.23,78232,0.27,0.07,
+2026-11-30T23:41:23,opentofu,v1.13.11,modules,10000,default backend=s3,1,apply_create,28.63,454684,93.27,3.03,10705752
+2026-11-30T23:41:38,opentofu,v1.13.11,modules,10000,default backend=s3,1,plan_noop_refresh,14.25,526948,64.36,1.84,
+2026-11-30T23:41:51,opentofu,v1.13.11,modules,10000,default backend=s3,1,plan_noop_norefresh,13.43,519524,58.22,1.87,
+2026-11-30T23:42:07,opentofu,v1.13.11,modules,10000,default backend=s3,1,apply_one_change,16.12,523256,66.56,2.1,
+2026-11-30T23:42:37,opentofu,v1.13.11,modules,10000,default backend=s3,2,apply_create,28.49,511324,92.99,2.96,10705752
+2026-11-30T23:42:51,opentofu,v1.13.11,modules,10000,default backend=s3,2,plan_noop_refresh,14.13,524492,64.68,1.95,
+2026-11-30T23:43:05,opentofu,v1.13.11,modules,10000,default backend=s3,2,plan_noop_norefresh,13.8,529492,58.38,1.79,
+2026-11-30T23:43:22,opentofu,v1.13.11,modules,10000,default backend=s3,2,apply_one_change,16.37,536748,66.15,2.01,
+2026-11-30T23:45:43,terraform,v1.17.2,modules,10000,default backend=s3,2,apply_create,139.2,805728,391.82,5.11,24131783
+2026-11-30T23:45:57,terraform,v1.17.2,modules,10000,default backend=s3,2,plan_noop_refresh,14.67,738180,57.28,1.88,
+2026-11-30T23:46:12,terraform,v1.17.2,modules,10000,default backend=s3,2,plan_noop_norefresh,14.64,725708,54.23,1.84,
+2026-11-30T23:46:32,terraform,v1.17.2,modules,10000,default backend=s3,2,apply_one_change,19.71,962552,66.47,2.26,
+2026-11-30T23:48:57,terraform,v1.17.2,modules,10000,default backend=s3,3,apply_create,144.04,803724,401.73,5.21,24131783
+2026-11-30T23:49:12,terraform,v1.17.2,modules,10000,default backend=s3,3,plan_noop_refresh,14.63,730868,57.06,1.88,
+2026-11-30T23:49:27,terraform,v1.17.2,modules,10000,default backend=s3,3,plan_noop_norefresh,15.26,718624,53.84,1.93,
+2026-11-30T23:49:47,terraform,v1.17.2,modules,10000,default backend=s3,3,apply_one_change,19.67,1014160,67.46,2.32,
+2026-11-30T23:50:17,opentofu,v1.13.11,modules,10000,default backend=s3,3,apply_create,28.97,448352,93.24,2.88,10705752
+2026-11-30T23:50:32,opentofu,v1.13.11,modules,10000,default backend=s3,3,plan_noop_refresh,14.16,528088,64.18,1.86,
+2026-11-30T23:50:45,opentofu,v1.13.11,modules,10000,default backend=s3,3,plan_noop_norefresh,13.62,530000,57.7,1.77,
+2026-11-30T23:51:02,opentofu,v1.13.11,modules,10000,default backend=s3,3,apply_one_change,16.44,560344,66.39,2.17,
